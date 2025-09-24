@@ -5,3 +5,4 @@ venv/
 *.pyc
 .DS_Store
 tableau/*.twbx
+data/household_power_consumption.txt
